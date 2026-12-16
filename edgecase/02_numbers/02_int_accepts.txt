@@ -1,0 +1,10 @@
+nb_drones: 1
+start_hub: s 0 0
+end_hub: e 1 0
+hub: u 2 0
+# 次の行で止まったら、その行頭に # を付けてもう一度
+hub: p 3 0 [max_drones=５]
+# 次の行で止まったら、その行頭に # を付けてもう一度
+hub: q ١ 0
+connection: s-e
+connection: s-u [max_link_capacity=1_0]

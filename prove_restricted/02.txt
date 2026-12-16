@@ -1,5 +1,0 @@
-# same, link written r-s -> 3 turns; D1-r-s or D1-s-r?
-nb_drones: 2
-start_hub: s 0 0
-end_hub: r 1 0 [zone=restricted]
-connection: r-s

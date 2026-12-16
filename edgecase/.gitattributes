@@ -1,0 +1,7 @@
+# keep LF on every checkout (core.autocrlf would turn the maps into CRLF)
+*.txt text eol=lf
+# these maps test the bytes themselves, so git must not touch them
+08_bytes/01_not_utf8.txt -text
+08_bytes/02_nul.txt -text
+08_bytes/03_bom.txt -text
+09_whole_file/03_no_final_newline.txt -text

@@ -1,0 +1,11 @@
+# 次の行で止まったら、その行頭に # を付けてもう一度
+hub: early 9 9
+nb_drones: 1
+start_hub: s 0 0
+end_hub: e 1 0
+connection: s-e
+# 次の行で止まったら、その行頭に # を付けてもう一度
+nb_drones: 1
+# 次の行で止まったら、その行頭に # を付けてもう一度
+connection: s-later
+hub: later 2 0

@@ -1,0 +1,9 @@
+nb_drones: 6
+start_hub: start 0 0
+hub: single 1 1
+hub: double 1 -1 [max_drones=2]
+end_hub: goal 2 0
+connection: start-single [max_link_capacity=6]
+connection: single-goal [max_link_capacity=6]
+connection: start-double [max_link_capacity=6]
+connection: double-goal [max_link_capacity=6]

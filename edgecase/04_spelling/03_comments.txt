@@ -1,0 +1,12 @@
+nb_drones: 1
+start_hub: s 0 0
+end_hub: e 1 0
+hub: u 2 0
+# 次の行で止まったら、その行頭に # を付けてもう一度
+hub: p 3 0 # note
+# 次の行で止まったら、その行頭に # を付けてもう一度
+hub: q 4 0 [color=#ff0000]
+# 次の行で止まったら、その行頭に # を付けてもう一度
+   # note
+connection: s-e
+connection: e-u#note

@@ -1,0 +1,2 @@
+# keep LF on every checkout (core.autocrlf would turn the maps into CRLF)
+*.txt text eol=lf

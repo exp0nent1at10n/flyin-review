@@ -1,8 +1,0 @@
-# two hubs at the same coordinates -> accept; visualizer must not crash
-nb_drones: 2
-start_hub: s 0 0
-hub: a 1 0
-hub: b 1 0
-end_hub: e 2 0
-connection: s-a
-connection: a-e

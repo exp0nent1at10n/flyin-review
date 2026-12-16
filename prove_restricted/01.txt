@@ -1,5 +1,0 @@
-# PDF p.13 example -> 3 turns (4 = link counted twice)
-nb_drones: 2
-start_hub: s 0 0
-end_hub: r 1 0 [zone=restricted]
-connection: s-r

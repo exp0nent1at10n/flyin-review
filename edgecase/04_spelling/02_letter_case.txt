@@ -1,0 +1,12 @@
+nb_drones: 1
+start_hub: s 0 0
+end_hub: e 1 0
+hub: u 2 0
+# 次の行で止まったら、その行頭に # を付けてもう一度
+HUB: p 3 0
+# 次の行で止まったら、その行頭に # を付けてもう一度
+hub: q 4 0 [ZONE=normal]
+# 次の行で止まったら、その行頭に # を付けてもう一度
+hub: r 5 0 [zone=PRIORITY]
+connection: s-e
+Connection: e-u
